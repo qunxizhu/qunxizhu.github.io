@@ -87,6 +87,24 @@ const publications = [
     pdf: "https://arxiv.org/pdf/2410.16694",
   }),
   makePub({
+    id: "2027_ICLR_luwanfeng",
+    title: "KoopCell: Koopman-Based Generative Model for Learning Single-Cell Dynamics from Distribution Snapshots",
+    authors: "Wanfeng Lu, Yutong Zhang, Keyi Zhou, Chenxin Ge, Wei Lin, Qunxi Zhu",
+    correspondingAuthors: ["Qunxi Zhu"],
+    venue: "ICLR 2027",
+    highlight: 'A Koopman-based generative framework that learns single-cell population dynamics from unpaired snapshots and models developmental branching through memory.',
+    pdf: "https://arxiv.org/abs/2609.33350",
+  }),
+  makePub({
+    id: "2027_ICLR_mahe",
+    title: "DisKO: Deep Koopman Learning in Distribution Space from Unpaired Snapshots",
+    authors: "He Ma, Xiaochen Liu, Wanfeng Lu, Ying Wang, Wei Lin, Qunxi Zhu",
+    correspondingAuthors: ["Qunxi Zhu"],
+    venue: "ICLR 2027",
+    highlight: 'A deep Koopman learning framework that models distribution dynamics directly from unpaired snapshots and enables long-horizon extrapolation.',
+    pdf: "https://arxiv.org/abs/2609.34629",
+  }),
+  makePub({
     id: "2026_Chaos_zhangjiaxuan",
     title: "A general framework for neural delay differential equations with various delay types",
     authors: "Jiaxuan Zhang, Qunxi Zhu, Wei Lin",
@@ -129,7 +147,7 @@ const publications = [
     correspondingAuthors: ["Qunxi Zhu", "Wei Lin"],
     venue: "ICML 2025",
     highlight: 'A framework that learns the event-triggered controller with minimal triggering times in resource-constrained scenarios.',
-    pdf: "https://arxiv.org/abs/2405.11406",
+    pdf: "https://arxiv.org/abs/2507.14653",
     poster: "png",
   }),
   makePub({
